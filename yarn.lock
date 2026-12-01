@@ -4898,9 +4898,9 @@
     "@types/node" "*"
 
 "@types/node@*", "@types/node@^10.1.0", "@types/node@^22.10.7", "@types/node@^25.0.0":
-  version "22.19.13"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.19.13.tgz#c03cab3d1f0e5542fa358ecfff08f9b34834884e"
-  integrity sha512-akNQMv0wW5uyRpD2v2IEyRSZiR+BeGuoB6L310EgGObO44HSMNT8z1xzio28V8qOrgYaopIDNA18YgdXd+qTiw==
+  version "22.20.7"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.20.7.tgz#7896a7b5a9f7e977d74ced8c5b91610ee569fc84"
+  integrity sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==
   dependencies:
     undici-types "~6.21.0"
 
@@ -16781,9 +16781,9 @@ retry-as-promised@^7.0.4:
   integrity sha512-hMD7odLOt3LkTjcif8aRZqi/hybjpLNgSk5oF5FCowfCjok6LukpN2bDX7R5wDmbgBQFn7YoBxSagmtXHaJYJw==
 
 retry-axios@^4.0.1:
-  version "4.0.1"
-  resolved "https://registry.npmjs.org/retry-axios/-/retry-axios-4.0.1.tgz#8f451bec02295eacf312338da5d80165c2de2934"
-  integrity sha512-IRU9UJ9P7BzW2tWGHT026I3GePfYQaJ6QAkC8QK1tum1BZyQ3LNeKihXKuqhv0eWaxJinXQ0PhfIX0aIj0b8Rw==
+  version "4.0.4"
+  resolved "https://registry.yarnpkg.com/retry-axios/-/retry-axios-4.0.4.tgz#cf7db69a6871a6bbe206ce313267e7b7cc0af6a0"
+  integrity sha512-Uuo1tiQLcicwF+GfN7BpZRlzXjBWrc+PJHW5miWtbO4lUiq45Z67xZeCzh/H9TY7yoByLXxZPwOYjIK3g5k6Pw==
 
 retry@0.13.1, retry@^0.13.1:
   version "0.13.1"
